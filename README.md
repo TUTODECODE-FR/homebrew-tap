@@ -10,21 +10,10 @@ Official Homebrew Tap for **TUTODECODE** applications on macOS.
 
 ## Installation
 
-Add the tap to your Homebrew installation:
+Add the tap and install T2DECODE:
 
 ```bash
 brew tap tutodecode-org/homebrew-tap
-```
-
-Trust the tap (required on first-time setup):
-
-```bash
-brew trust tutodecode-org/tap
-```
-
-Install T2DECODE:
-
-```bash
 brew install --cask t2decode
 ```
 
