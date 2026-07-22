@@ -1,6 +1,6 @@
 cask "t2decode" do
-  version "1.0.2.4"
-  sha256 "444748ac8bde5ded451ba7c4c7184a9d4a19e4d7b229191f8816010314ad7419"
+  version "1.0.2.7"
+  sha256 "2785bca0c27da78a5ddc6bd4b127a0f23983a2b726ad0675881c8924cae3e1d3"
 
   url "https://downloads.sourceforge.net/project/t2decode/v#{version}/T2DECODE-macOS.dmg",
       verified: "downloads.sourceforge.net/t2decode/"
