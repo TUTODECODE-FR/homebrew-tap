@@ -13,7 +13,7 @@ cask "t2decode" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :catalina"
+  depends_on macos: :catalina
 
   app "T2DECODE.app"
 
