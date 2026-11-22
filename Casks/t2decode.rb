@@ -2,8 +2,7 @@ cask "t2decode" do
   version "1.0.7"
   sha256 "62a498899acbd7bfebf931bf3bf933e3ecb5a64e48b55c5595a6bdb0189176ef"
 
-  url "https://github.com/TUTODECODE-FR/T2DECODE/releases/download/v#{version}/T2DECODE-macOS.dmg",
-      verified: "github.com/TUTODECODE-FR/T2DECODE/"
+  url "https://github.com/TUTODECODE-FR/T2DECODE/releases/download/v#{version}/T2DECODE-macOS.dmg"
   name "T2DECODE"
   desc "Offline simulator and toolkit for networking and cybersecurity"
   homepage "https://tutodecode.org/"
