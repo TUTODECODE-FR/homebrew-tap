@@ -6,7 +6,7 @@
 
 <p><strong>Apprendre. Construire. Comprendre.</strong></p>
 
-<p>Tap Homebrew officiel des applications TUTODECODE pour macOS (Official Homebrew Tap for TUTODECODE applications on macOS).</p>
+<p>Tap Homebrew des applications TUTODECODE pour macOS.</p>
 
 <p>
 <a href="https://github.com/TUTODECODE-FR/T2DECODE/releases/latest"><img src="https://img.shields.io/github/v/release/TUTODECODE-FR/T2DECODE?label=T2DECODE&style=flat-square&labelColor=000000&color=F5EBDA" alt="Release T2DECODE"></a>
@@ -20,34 +20,34 @@
 
 </div>
 
-## Available Casks
+## Casks disponibles
 
-| Cask | Description | Command |
+| Cask | Description | Commande |
 | :--- | :--- | :--- |
-| **t2decode** | Offline educational platform & technical toolkit for networking, Linux & cybersecurity. | `brew install --cask tutodecode-fr/tap/t2decode` |
+| `t2decode` | Apprendre les réseaux, Linux et la cybersécurité hors ligne. | `brew install --cask tutodecode-fr/tap/t2decode` |
+| `t2c-phantom` | Réseau de pairs pseudonymes pour des sites signés (pré-version). | `brew install --cask tutodecode-fr/tap/t2c-phantom` |
+| `tdc-studio` | Écrire des cours au format `.tdc`. Ajouté à la première release signée. | `brew install --cask tutodecode-fr/tap/tdc-studio` |
 
 ## Installation
 
-Add the tap and install T2DECODE:
+Ajouter le tap et installer T2DECODE :
 
 ```bash
 brew tap tutodecode-fr/tap
 brew install --cask t2decode
 ```
 
-## Maintenance & Upgrades
-
-To upgrade to the latest release:
+## Mise à jour
 
 ```bash
 brew upgrade --cask t2decode
 ```
 
-## Repository & Resources
+## Liens
 
-- **Main Repository**: [GitHub T2DECODE](https://github.com/TUTODECODE-FR/T2DECODE)
-- **Official Website**: [tutodecode.org](https://tutodecode.org)
-- **License**: [GNU General Public License v3.0 (GPLv3)](https://github.com/TUTODECODE-FR/T2DECODE/blob/main/LICENSE)
+- Dépôt principal : [T2DECODE](https://github.com/TUTODECODE-FR/T2DECODE)
+- Site : [tutodecode.org](https://tutodecode.org)
+- Licence : [GNU GPL v3.0](https://github.com/TUTODECODE-FR/T2DECODE/blob/main/LICENSE)
 
 ---
 
