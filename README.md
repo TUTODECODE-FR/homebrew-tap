@@ -25,6 +25,8 @@
 | Cask | Description | Commande |
 | :--- | :--- | :--- |
 | `t2decode` | Apprendre les réseaux, Linux et la cybersécurité hors ligne. | `brew install --cask tutodecode-fr/tap/t2decode` |
+| `t2c-phantom` | Réseau de pairs pseudonymes pour des sites signés (pré-version). | `brew install --cask tutodecode-fr/tap/t2c-phantom` |
+| `tdc-studio` | Écrire des cours au format `.tdc`. Ajouté à la première release signée. | `brew install --cask tutodecode-fr/tap/tdc-studio` |
 
 ## Installation
 
