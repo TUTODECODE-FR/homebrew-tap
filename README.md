@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tutodecode.org"><img src="https://raw.githubusercontent.com/TUTODECODE-FR/T2DECODE/main/assets/TDC.png" width="112" height="112" alt="TUTODECODE"></a>
+<a href="https://tutodecode.org"><img src="docs/images/banniere.jpg" width="100%" alt="Homebrew : Installe T2DECODE sur macOS"></a>
 
 <h1>TUTODECODE / homebrew-tap</h1>
 
